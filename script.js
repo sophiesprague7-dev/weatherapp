@@ -6,7 +6,7 @@ form.addEventListener("submit", async (event) => {
   event.preventDefault();
   const city = cityInput.value.trim();
 
-  const apiKey = "19e9274bcc3cc8ff31bbf6924c39c7bd"; // Replace
+  const apiKey = ; // Replace
   const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
 
   try {
